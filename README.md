@@ -9,6 +9,8 @@ program that writes one line to `/output/entry.txt`.
 
 An alarm clock that takes its job dead seriously resigns in writing: the grievance is 4,127 snoozes with not one on-time rising, the last day is its final alarm Friday at 6:00 a.m., and the handover goes to the kettle.
 
+The program checks the letter before writing it: it must read as a resignation, name the snooze grievance and the last alarm, and hand the job over.
+
 ## Run it
 
 ```sh

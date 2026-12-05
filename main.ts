@@ -37,6 +37,9 @@ function validate(text: string): Problem[] {
   if (!/last alarm/i.test(text)) {
     problems.push("entry must name its last day");
   }
+  if (!/kettle|handover|take it from/i.test(text)) {
+    problems.push("entry must name a handover for the job");
+  }
   return problems;
 }
 
